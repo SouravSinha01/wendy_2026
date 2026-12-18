@@ -2,16 +2,15 @@
 
 Retained playback: 2026-09-19T06:10:18.377000 to 2026-12-17T18:02:07.518000
 
-## March–December headline figures
+## March–December overview
 
 - Period: March–December 2026
 - Track starts: 9K
 - Nominal track hours: 3,000+
 - Monthly listening servers: 35
 
-These are owner-provided approximate figures for the Wrapped. The detailed
-playback numbers below come from the retained MongoDB records and are not
-an all-year audit of the headline figures.
+These overview figures are approximate values provided by the bot owner.
+The detailed playback numbers below come from the retained MongoDB records.
 
 ## Playback
 
