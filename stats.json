@@ -116,8 +116,6 @@
   ],
   "confirmed_vibe_source": "Owner-confirmed moods and 2026 vibe-earned cards",
   "estimated_monthly_track_starts": {
-    "2026-01": 705,
-    "2026-02": 470,
     "2026-03": 421,
     "2026-04": 611,
     "2026-05": 676,
@@ -145,5 +143,12 @@
   "playback_estimate_rate_range": [
     13.23,
     22.77
-  ]
+  ],
+  "story_stats": {
+    "track_starts_label": "9K",
+    "nominal_hours_label": "3,000+",
+    "monthly_listening_servers": 35,
+    "period": "March–December 2026",
+    "source": "Owner-provided approximate 2026 figures"
+  }
 }
