@@ -1,6 +1,5 @@
 # Miss Wendy 2026 Wrapped — all servers
 
-Generated: 2026-12-18T05:03:29.121530+00:00  
 Retained playback: 2026-09-19T06:10:18.377000 to 2026-12-17T18:02:07.518000
 
 ## Playback
@@ -37,6 +36,21 @@ Retained playback: 2026-09-19T06:10:18.377000 to 2026-12-17T18:02:07.518000
 - 2026-11: 397
 - 2026-12: 280
 
+### Illustrative earlier-month estimates
+
+- 2026-01: 561 estimated starts
+- 2026-02: 506 estimated starts
+- 2026-03: 561 estimated starts
+- 2026-04: 542 estimated starts
+- 2026-05: 561 estimated starts
+- 2026-06: 542 estimated starts
+- 2026-07: 561 estimated starts
+- 2026-08: 561 estimated starts
+
+Estimated from complete recorded months ['2026-10', '2026-11']
+at 18.08 starts per day. These values are
+excluded from the recorded playback total.
+
 ## Community
 
 - Top.gg total votes (owner reported): 405
@@ -53,9 +67,30 @@ Retained playback: 2026-09-19T06:10:18.377000 to 2026-12-17T18:02:07.518000
 - 2026-11: 96 servers
 - 2026-12: 97 servers
 
+Estimated counts used only to fill the March–August chart:
+
+- 2026-03: 91 estimated servers
+- 2026-04: 92 estimated servers
+- 2026-05: 92 estimated servers
+- 2026-06: 93 estimated servers
+- 2026-07: 94 estimated servers
+- 2026-08: 94 estimated servers
+
 Source: PM2 startup counts and logged joins/leaves; timestamps are IST. Last observed event:
 2026-12-18 09:50:26. These are observed counts,
 not a complete 2026 server join history.
+
+### Vibe moods
+
+Confirmed from vibe-earned 2026 cards: chill, sad.
+This is evidence of use, not a complete mood-use count or ranking.
+
+### Wendy features shown
+
+Music search and links, Spotify playlist import, queue controls, autoplay,
+Vibes, AI Mix, request channels and voting, playlists, card collection and trades,
+24/7 voice, DJ settings, history, and weekly recaps. These are feature highlights;
+usage counts were not recorded for each feature.
 
 ## Reading the numbers
 

@@ -106,5 +106,37 @@
     "2026-11": 96,
     "2026-12": 97
   },
-  "server_count_source": "PM2 startup counts and logged joins/leaves; timestamps are IST"
+  "server_count_source": "PM2 startup counts and logged joins/leaves; timestamps are IST",
+  "confirmed_vibe_moods": [
+    "chill",
+    "sad"
+  ],
+  "confirmed_vibe_source": "2026 vibe-earned card genres",
+  "estimated_monthly_track_starts": {
+    "2026-01": 561,
+    "2026-02": 506,
+    "2026-03": 561,
+    "2026-04": 542,
+    "2026-05": 561,
+    "2026-06": 542,
+    "2026-07": 561,
+    "2026-08": 561
+  },
+  "playback_estimate_basis": [
+    "2026-10",
+    "2026-11"
+  ],
+  "playback_estimate_daily_rate": 18.08,
+  "estimated_monthly_server_counts": {
+    "2026-03": 91,
+    "2026-04": 92,
+    "2026-05": 92,
+    "2026-06": 93,
+    "2026-07": 94,
+    "2026-08": 94
+  },
+  "server_estimate_basis": [
+    "2026-09",
+    "2026-12"
+  ]
 }
