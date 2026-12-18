@@ -1,0 +1,110 @@
+{
+  "year": 2026,
+  "generated_at_utc": "2026-12-18T05:03:29.121530+00:00",
+  "playback_start_utc": "2026-09-19T06:10:18.377000",
+  "playback_end_utc": "2026-12-17T18:02:07.518000",
+  "track_starts": 1702,
+  "active_servers": 22,
+  "unique_requesters": 41,
+  "unique_tracks_approx": 1033,
+  "unique_credited_artists": 637,
+  "nominal_duration_ms": 1002461058,
+  "top_tracks": [
+    {
+      "title": "Kalra Saab - Aise Na Pagal Karo (Official Music Video)",
+      "artist": "Kalra Saab",
+      "plays": 37
+    },
+    {
+      "title": "Barsaat - Banjaare (Official Video)",
+      "artist": "Banjaare and Sony Music India",
+      "plays": 31
+    },
+    {
+      "title": "Pyaar- Ashu Maharajj Prod.by Raiz Universe|| Official audio",
+      "artist": "Ashu Maharajj",
+      "plays": 26
+    },
+    {
+      "title": "Maula Mere Maula | Anwar (2007) | Siddharth Koirala | Nauheed Cyrusi| Bollywood Romantic Song",
+      "artist": "Shemaroo Romantic Songs",
+      "plays": 26
+    },
+    {
+      "title": "Anuv Jain - AFSOS ft. AP Dhillon (Official Visualizer)",
+      "artist": "Anuv Jain",
+      "plays": 25
+    }
+  ],
+  "top_credited_artists": [
+    {
+      "name": "T-Series",
+      "plays": 105
+    },
+    {
+      "name": "WaveMusic",
+      "plays": 64
+    },
+    {
+      "name": "Sony Music India",
+      "plays": 56
+    },
+    {
+      "name": "GRYFFIN",
+      "plays": 38
+    },
+    {
+      "name": "Kalra Saab",
+      "plays": 37
+    }
+  ],
+  "busiest_day_utc": "2026-10-18",
+  "busiest_day_plays": 117,
+  "monthly_track_starts": {
+    "2026-09": 319,
+    "2026-10": 706,
+    "2026-11": 397,
+    "2026-12": 280
+  },
+  "first_track": {
+    "title": "Cartoon, Jéja, Time To Talk - Omen (Ft. Asena) | DnB | NCS - Copyright Free Music",
+    "artist": "NoCopyrightSounds"
+  },
+  "last_track": {
+    "title": "Tove Lo - Blood In Your Eyes (From Grand Theft Auto VI: The Album)",
+    "artist": "Atlantic Records and Tove Lo"
+  },
+  "voted_requests": 1,
+  "approved_requests": 1,
+  "currently_held_cards_earned": 87,
+  "card_rarities": {
+    "common": 28,
+    "epic": 8,
+    "film_star": 7,
+    "icon": 1,
+    "korean_actor": 2,
+    "kpop": 1,
+    "legendary": 3,
+    "mythic": 1,
+    "rare": 29,
+    "singer": 7
+  },
+  "existing_playlists_created": 23,
+  "notes": [
+    "Playback history expires after 90 days; this is not a full-year playback count.",
+    "Track starts include skipped songs; nominal duration is not actual listening time.",
+    "Unique songs use case-insensitive title plus credited artist/channel.",
+    "Card and playlist totals include only records still present in MongoDB."
+  ],
+  "topgg_total_votes": 405,
+  "topgg_vote_source": "Owner-reported Top.gg total",
+  "total_servers_observed": 97,
+  "server_count_observed_at_ist": "2026-12-18 09:50:26",
+  "monthly_observed_server_counts": {
+    "2026-09": 95,
+    "2026-10": 96,
+    "2026-11": 96,
+    "2026-12": 97
+  },
+  "server_count_source": "PM2 startup counts and logged joins/leaves; timestamps are IST"
+}
