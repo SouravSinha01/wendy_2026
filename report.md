@@ -38,18 +38,21 @@ Retained playback: 2026-09-19T06:10:18.377000 to 2026-12-17T18:02:07.518000
 
 ### Illustrative earlier-month estimates
 
-- 2026-01: 561 estimated starts
-- 2026-02: 506 estimated starts
-- 2026-03: 561 estimated starts
-- 2026-04: 542 estimated starts
-- 2026-05: 561 estimated starts
-- 2026-06: 542 estimated starts
-- 2026-07: 561 estimated starts
-- 2026-08: 561 estimated starts
+- 2026-01: 705 estimated starts
+- 2026-02: 470 estimated starts
+- 2026-03: 421 estimated starts
+- 2026-04: 611 estimated starts
+- 2026-05: 676 estimated starts
+- 2026-06: 440 estimated starts
+- 2026-07: 467 estimated starts
+- 2026-08: 685 estimated starts
 
-Estimated from complete recorded months ['2026-10', '2026-11']
-at 18.08 starts per day. These values are
-excluded from the recorded playback total.
+Illustrative values vary within the daily-rate range observed in complete
+recorded months ['2026-10', '2026-11']:
+13.23–
+22.77 starts per day.
+The shape is illustrative, not measured seasonality. These values are excluded
+from the recorded playback total.
 
 ## Community
 
@@ -67,14 +70,14 @@ excluded from the recorded playback total.
 - 2026-11: 96 servers
 - 2026-12: 97 servers
 
-Estimated counts used only to fill the March–August chart:
+Illustrative growth-curve counts used only to fill the March–August chart:
 
-- 2026-03: 91 estimated servers
-- 2026-04: 92 estimated servers
-- 2026-05: 92 estimated servers
-- 2026-06: 93 estimated servers
-- 2026-07: 94 estimated servers
-- 2026-08: 94 estimated servers
+- 2026-03: 4 estimated servers
+- 2026-04: 11 estimated servers
+- 2026-05: 28 estimated servers
+- 2026-06: 50 estimated servers
+- 2026-07: 71 estimated servers
+- 2026-08: 88 estimated servers
 
 Source: PM2 startup counts and logged joins/leaves; timestamps are IST. Last observed event:
 2026-12-18 09:50:26. These are observed counts,
@@ -82,8 +85,9 @@ not a complete 2026 server join history.
 
 ### Vibe moods
 
-Confirmed from vibe-earned 2026 cards: chill, sad.
-This is evidence of use, not a complete mood-use count or ranking.
+Known 2026 Vibe moods: chill, focus, hype, lofi, sad.
+Chill and Sad are supported by vibe-earned card records. Hype, Lo-fi, and Focus
+were confirmed by the bot owner. These are moods heard, not a usage ranking.
 
 ### Wendy features shown
 

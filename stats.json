@@ -109,18 +109,21 @@
   "server_count_source": "PM2 startup counts and logged joins/leaves; timestamps are IST",
   "confirmed_vibe_moods": [
     "chill",
+    "focus",
+    "hype",
+    "lofi",
     "sad"
   ],
-  "confirmed_vibe_source": "2026 vibe-earned card genres",
+  "confirmed_vibe_source": "Owner-confirmed moods and 2026 vibe-earned cards",
   "estimated_monthly_track_starts": {
-    "2026-01": 561,
-    "2026-02": 506,
-    "2026-03": 561,
-    "2026-04": 542,
-    "2026-05": 561,
-    "2026-06": 542,
-    "2026-07": 561,
-    "2026-08": 561
+    "2026-01": 705,
+    "2026-02": 470,
+    "2026-03": 421,
+    "2026-04": 611,
+    "2026-05": 676,
+    "2026-06": 440,
+    "2026-07": 467,
+    "2026-08": 685
   },
   "playback_estimate_basis": [
     "2026-10",
@@ -128,15 +131,19 @@
   ],
   "playback_estimate_daily_rate": 18.08,
   "estimated_monthly_server_counts": {
-    "2026-03": 91,
-    "2026-04": 92,
-    "2026-05": 92,
-    "2026-06": 93,
-    "2026-07": 94,
-    "2026-08": 94
+    "2026-03": 4,
+    "2026-04": 11,
+    "2026-05": 28,
+    "2026-06": 50,
+    "2026-07": 71,
+    "2026-08": 88
   },
   "server_estimate_basis": [
     "2026-09",
     "2026-12"
+  ],
+  "playback_estimate_rate_range": [
+    13.23,
+    22.77
   ]
 }
